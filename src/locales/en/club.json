@@ -3,11 +3,155 @@
     "logoAlt": "Turku Terror logo",
     "hero": {
       "title": "Turku Terror",
-      "pitch": "Ultimate club in Turku – come and give it a try!"
+      "pitch": "Ultimate club in Turku – come and give it a try!",
+      "ctaTrainings": "Come to practice",
+      "ctaContact": "Contact us"
     },
-    "placeholder": {
-      "title": "Under construction",
-      "text": "Aleksi: The club pages are under construction. Training times, information about the sport and the club, and how to join are coming soon."
+    "sectionNav": "Page sections",
+    "sections": {
+      "ultimate": "What is ultimate?",
+      "about": "The club",
+      "trainings": "Practices",
+      "juniors": "Juniors and beginners",
+      "join": "Join and get a licence",
+      "shop": "Shop",
+      "rules": "Rules",
+      "follow": "Follow us",
+      "contact": "Contact"
+    },
+    "ultimate": {
+      "paragraphs": [
+        "Ultimate is a fast-paced team sport played with a flying disc. A team scores when a player catches the disc in the end zone their opponents are defending.",
+        "You can't run with the disc – the team moves it up the field by passing. The thrower has 10 seconds (8 indoors) to release the disc. If a pass fails, the other team takes possession.",
+        "Outdoors it's played 7 against 7 and indoors 5 against 5. There are women's, open and mixed divisions; mixed teams have both women and men on the field.",
+        "Ultimate is a non-contact sport with no referees: players make their own calls, guided by the Spirit of the Game. That's how it's played at every level, all the way up to the World Championships."
+      ]
+    },
+    "about": {
+      "paragraphs": [
+        "Turku Terror Ultimate ry is an ultimate club in Turku, founded in 1994.",
+        "We play in the Finnish championship series in the women's, open and mixed divisions, and in the second division in the open division. New players are always welcome – no experience needed.",
+        "We practise outdoors from spring to early autumn and indoors from autumn through winter.",
+        "Every summer we organise Yyteri Beach Ultimate, a beach tournament in Yyteri, Pori. The first YBU was played in 1999."
+      ],
+      "todo": "TODO(owner): History after 2005 and the club's values.",
+      "historyTitle": "History",
+      "history": [
+        {
+          "year": "1994",
+          "text": "Mika Nyyssönen, Kevin Whitty and Jukka Virtanen move to Turku to study and start playing ultimate in the big gym of Turun normaalikoulu."
+        },
+        {
+          "year": "1995",
+          "text": "First tournament, the Tampere winter tournament – where the club also gets its name: Terror."
+        },
+        {
+          "year": "1996",
+          "text": "Junior activities begin, thanks to demos in local schools."
+        },
+        {
+          "year": "1997",
+          "text": "Terror organises its first own tournament when NSUT is played in Turku."
+        },
+        {
+          "year": "1999",
+          "text": "Promotion to the Finnish championship series and the first Yyteri Beach Ultimate, organised together with Mustavaris from Pori. The club becomes a registered association."
+        },
+        {
+          "year": "2000",
+          "text": "Fourth place in the championship series, and wins at Yyteri and NSUT."
+        },
+        {
+          "year": "2004",
+          "text": "First national championship medal, bronze in the open division. In the summer, the World Ultimate Championships for national teams are held in Turku, led by Terror members."
+        },
+        {
+          "year": "2005",
+          "text": "Finnish indoor champions in the open division – the first title won outside the Helsinki region – and junior gold on the same day."
+        }
+      ]
+    },
+    "trainings": {
+      "intro": "Current practice times:",
+      "day": "Day",
+      "time": "Time",
+      "place": "Place",
+      "group": "Group",
+      "groups": {
+        "adults": "Adults",
+        "juniors": "Juniors"
+      },
+      "nimenhuutoText": "Club players sign up for practices on Nimenhuuto.",
+      "nimenhuutoButton": "Sign up on Nimenhuuto",
+      "firstTime": {
+        "title": "First time?",
+        "items": [
+          "No experience needed – just come and try!",
+          "Bring sports clothes, indoor shoes (cleats outdoors) and a water bottle.",
+          "Questions? Message us on Instagram @turkuterror or by email."
+        ]
+      },
+      "outdoorText": "In the outdoor season we practise twice a week, one of the practices always on Sunday. Outdoor practice times are published in the spring.",
+      "feesText": "Practice fees are paid in the club's Holvi web shop.",
+      "feesLink": "Pay practice fees →",
+      "indoorText": "In the indoor season we practise twice a week: on Sundays, and on Tuesdays and Thursdays in alternating weeks.",
+      "everyOtherWeek": "every other week"
+    },
+    "juniors": {
+      "juniorTitle": "Juniors",
+      "juniorText": "Junior practice is on Tuesdays at 17:30–19:00 in the lower gym of Nummen koulu.",
+      "juniorTodo": "TODO(owner): Junior age group and a contact person for juniors and parents.",
+      "beginnerTitle": "Beginners",
+      "beginnerText": "Beginners are welcome at the adult practices. We usually run beginner courses in spring and autumn – the next course will be announced here and on Instagram."
+    },
+    "join": {
+      "intro": "To play, you need a membership of the Finnish Flying Disc Association (Suomen Liitokiekkoliitto) and a licence. Both are bought in the Suomisport service.",
+      "steps": [
+        {
+          "title": "Create a Sporttitili account",
+          "text": "Go to suomisport.fi, choose “Sisään Suomisporttiin” (Log in to Suomisport) and create a Sporttitili account."
+        },
+        {
+          "title": "Buy the federation membership",
+          "text": "In Suomisport the membership is listed among the licences, not in a separate membership section."
+        },
+        {
+          "title": "Buy a licence",
+          "text": "Choose a full-season licence, or a summer-only or winter-only licence, depending on what you play. Membership and licence are separate purchases – neither includes the other."
+        },
+        {
+          "title": "Choose Suomen Liitokiekkoliitto as your club",
+          "text": "Turku Terror is not listed in Suomisport, so choose Suomen Liitokiekkoliitto as your club."
+        },
+        {
+          "title": "Insurance (optional)",
+          "text": "Insurance can only be bought after the licence."
+        }
+      ],
+      "notes": [
+        "The membership season runs from 1 May to 30 April.",
+        "A hobby licence is enough for summer hobby tournaments."
+      ],
+      "source": "Prices and full instructions (in Finnish): ultimate.fi"
+    },
+    "shop": {
+      "text": "In our Holvi web shop you can pay practice fees and buy club and Yyteri Beach Ultimate merchandise.",
+      "button": "Go to the shop",
+      "photosTodo": "TODO(owner): 2–3 product photos."
+    },
+    "rules": {
+      "text": "In ultimate the players make their own calls, so it's worth getting to know the rules.",
+      "basics": "Basic rules of ultimate (ultimate.fi, in Finnish)",
+      "spirit": "Spirit of the Game (ultimate.fi, in Finnish)",
+      "wfdf": "Official WFDF rules"
+    },
+    "follow": {
+      "text": "News, photos and announcements on social media."
+    },
+    "contact": {
+      "text": "Questions about practices, juniors or the club? Get in touch!",
+      "emailButton": "Send us an email",
+      "emailLabel": "Email"
     },
     "banner": {
       "text": "Yyteri Beach Ultimate {{year}} →",

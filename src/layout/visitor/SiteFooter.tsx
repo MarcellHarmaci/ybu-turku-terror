@@ -10,7 +10,7 @@ const SiteFooter = () => {
   return (
     <footer className="border-t border-sidebar-border bg-sidebar">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-1 p-4 text-sm text-muted-foreground">
-        <span>© Turku Terror</span>
+        <span>© Turku Terror Ultimate ry</span>
         <Link to={`mailto:${site.contactEmail}`}>{t("footer.email")}</Link>
         <Link to={links.instagram} target="_blank" rel="noopener noreferrer">
           Instagram

@@ -9,19 +9,27 @@ import {
   SidebarMenuItem,
   useSidebar,
 } from "@/components/ui/sidebar"
-import { PATHS } from "@/consts"
+import { CLUB_SECTIONS, PATHS, type ClubSectionId } from "@/consts"
 import { useLocalizedPath } from "@/hooks/useLocalizedPath"
 import { useSection } from "@/hooks/useSection"
 import {
   IconBeach,
+  IconBrandInstagram,
   IconCalendarEvent,
   IconClipboardCheck,
+  IconDisc,
   IconGavel,
   IconHome,
+  IconIdBadge2,
   IconInfoCircle,
   IconList,
+  IconMail,
   IconNews,
+  IconSchool,
+  IconShoppingBag,
   IconTrophy,
+  IconUsersGroup,
+  type Icon,
 } from "@tabler/icons-react"
 import { useTranslation } from "react-i18next"
 import { Link } from "react-router"
@@ -115,12 +123,27 @@ const VisitorSidebar = () => {
     },
   ]
 
-  // TODO(Phase 3): anchor links to the club page sections
+  const clubSectionIcons: Record<ClubSectionId, Icon> = {
+    ultimate: IconDisc,
+    about: IconUsersGroup,
+    trainings: IconCalendarEvent,
+    juniors: IconSchool,
+    join: IconIdBadge2,
+    shop: IconShoppingBag,
+    rules: IconGavel,
+    follow: IconBrandInstagram,
+    contact: IconMail,
+  }
   const clubGroups = [
     {
       title: t("nav.clubGroup"),
       items: [
         { name: t("nav.clubHome"), url: PATHS.CLUB.HOME, icon: IconHome },
+        ...CLUB_SECTIONS.map((id) => ({
+          name: t(`club.sections.${id}`),
+          url: `${PATHS.CLUB.HOME}#${id}`,
+          icon: clubSectionIcons[id],
+        })),
       ],
     },
   ]
