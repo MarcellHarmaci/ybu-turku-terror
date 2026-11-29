@@ -1,18 +1,9 @@
+import { lazy, Suspense } from "react"
 import { BrowserRouter, Navigate, Route, Routes } from "react-router"
 import { LEGACY_REDIRECTS, PATHS } from "./consts"
-import AdminLayout from "./layout/admin"
 import LanguageRoute from "./layout/LanguageRoute"
 import VisitorLayout from "./layout/visitor"
 import { localizePath } from "./lib/paths"
-import AdminHome from "./pages/admin/AdminHome"
-import { JuniorGameListUrlEditor } from "./pages/admin/junior-url/JuniorGameListUrlEditor"
-import { JuniorScheduleUrlEditor } from "./pages/admin/junior-url/JuniorScheduleUrlEditor"
-import { JuniorStandingsUrlEditor } from "./pages/admin/junior-url/JuniorStandingsUrlEditor"
-import NewsEditor from "./pages/admin/news/NewsEditor"
-import SiteModeEditor from "./pages/admin/site/SiteModeEditor"
-import { GameListUrlEditor } from "./pages/admin/url/GameListUrlEditor"
-import { ScheduleUrlEditor } from "./pages/admin/url/ScheduleUrlEditor"
-import { StandingsUrlEditor } from "./pages/admin/url/StandingsUrlEditor"
 import ClubHome from "./pages/visitor/club/ClubHome"
 import GameList from "./pages/visitor/GameList"
 import Home from "./pages/visitor/Home"
@@ -28,6 +19,43 @@ import Teams from "./pages/visitor/Teams"
 import JuniorGameList from "./pages/visitor/junior/JuniorGameList"
 import JuniorSchedule from "./pages/visitor/junior/JuniorSchedule"
 import JuniorStandings from "./pages/visitor/junior/JuniorStandings"
+
+// The admin area is loaded on demand: it pulls in the rich-text editor,
+// KaTeX and TipTap (~2 MB), which visitors never need.
+const AdminLayout = lazy(() => import("./layout/admin"))
+const AdminHome = lazy(() => import("./pages/admin/AdminHome"))
+const NewsEditor = lazy(() => import("./pages/admin/news/NewsEditor"))
+const SiteModeEditor = lazy(() => import("./pages/admin/site/SiteModeEditor"))
+const GameListUrlEditor = lazy(() =>
+  import("./pages/admin/url/GameListUrlEditor").then((m) => ({
+    default: m.GameListUrlEditor,
+  }))
+)
+const ScheduleUrlEditor = lazy(() =>
+  import("./pages/admin/url/ScheduleUrlEditor").then((m) => ({
+    default: m.ScheduleUrlEditor,
+  }))
+)
+const StandingsUrlEditor = lazy(() =>
+  import("./pages/admin/url/StandingsUrlEditor").then((m) => ({
+    default: m.StandingsUrlEditor,
+  }))
+)
+const JuniorGameListUrlEditor = lazy(() =>
+  import("./pages/admin/junior-url/JuniorGameListUrlEditor").then((m) => ({
+    default: m.JuniorGameListUrlEditor,
+  }))
+)
+const JuniorScheduleUrlEditor = lazy(() =>
+  import("./pages/admin/junior-url/JuniorScheduleUrlEditor").then((m) => ({
+    default: m.JuniorScheduleUrlEditor,
+  }))
+)
+const JuniorStandingsUrlEditor = lazy(() =>
+  import("./pages/admin/junior-url/JuniorStandingsUrlEditor").then((m) => ({
+    default: m.JuniorStandingsUrlEditor,
+  }))
+)
 
 /** Visitor routes for one language: Finnish at the bare paths, English under "/en". */
 const visitorRoutes = (language: "fi" | "en") => {
@@ -81,7 +109,14 @@ const RouteConfig = () => (
         <Route key={from} path={from} element={<Navigate to={to} replace />} />
       ))}
 
-      <Route path={PATHS.ADMIN.HOME} element={<AdminLayout />}>
+      <Route
+        path={PATHS.ADMIN.HOME}
+        element={
+          <Suspense fallback={<p className="p-6">Loading…</p>}>
+            <AdminLayout />
+          </Suspense>
+        }
+      >
         <Route index element={<AdminHome />} />
         <Route path={PATHS.ADMIN.SITE} element={<SiteModeEditor />} />
         <Route path={PATHS.ADMIN.NEWS} element={<NewsEditor />} />
