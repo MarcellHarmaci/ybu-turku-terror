@@ -42,5 +42,15 @@
   },
   "footer": {
     "email": "Sähköposti"
+  },
+  "calendar": {
+    "iframeTitle": "Turku Terrorin treenikalenteri",
+    "title": "Kalenteri",
+    "privacy": "Kalenteri ladataan Googlelta, joka voi asettaa evästeitä. Kalenteri näytetään vasta, kun painat painiketta.",
+    "show": "Näytä kalenteri",
+    "open": "Avaa Google-kalenterissa",
+    "subscribe": "iCal",
+    "addToGoogle": "Lisää Google-kalenteriin",
+    "subscribeTitle": "Tilaa kalenterit omaan kalenteriisi:"
   }
 }

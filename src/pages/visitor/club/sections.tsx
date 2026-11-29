@@ -1,3 +1,4 @@
+import CalendarEmbed from "@/components/custom/CalendarEmbed"
 import EmailButton from "@/components/custom/EmailButton"
 import Link from "@/components/custom/Link"
 import { Button } from "@/components/ui/button"
@@ -116,6 +117,13 @@ export const Trainings = () => {
       </Table>
       <p>{t("club.trainings.indoorText")}</p>
       <p>{t("club.trainings.outdoorText")}</p>
+
+      {site.googleCalendars.length > 0 && (
+        <>
+          <h3 className="mt-2 text-lg font-semibold">{t("calendar.title")}</h3>
+          <CalendarEmbed calendars={site.googleCalendars} />
+        </>
+      )}
 
       <p>{t("club.trainings.nimenhuutoText")}</p>
       <div>
