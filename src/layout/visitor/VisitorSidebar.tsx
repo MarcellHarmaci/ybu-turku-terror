@@ -10,11 +10,14 @@ import {
   useSidebar,
 } from "@/components/ui/sidebar"
 import { PATHS } from "@/consts"
+import { useLocalizedPath } from "@/hooks/useLocalizedPath"
+import { useSection } from "@/hooks/useSection"
 import {
   IconBeach,
   IconCalendarEvent,
   IconClipboardCheck,
   IconGavel,
+  IconHome,
   IconInfoCircle,
   IconList,
   IconNews,
@@ -31,29 +34,31 @@ import ThemeToggle from "../../components/custom/sidebar/ThemeToggle"
 const VisitorSidebar = () => {
   const { openMobile, setOpenMobile } = useSidebar()
   const { t, i18n } = useTranslation()
+  const localize = useLocalizedPath()
+  const section = useSection()
 
-  const sidebarConfig = {
-    navGeneral: {
+  const tournamentGroups = [
+    {
       title: t("sidebar.general.title"),
       items: [
         {
           name: t("sidebar.general.info"),
-          url: PATHS.HOME,
+          url: PATHS.TOURNAMENT.HOME,
           icon: IconInfoCircle,
         },
         {
           name: t("sidebar.general.rules"),
-          url: PATHS.RULES,
+          url: PATHS.TOURNAMENT.RULES,
           icon: IconGavel,
         },
         {
           name: t("sidebar.general.signup"),
-          url: PATHS.SIGN_UP,
+          url: PATHS.TOURNAMENT.SIGN_UP,
           icon: IconClipboardCheck,
         },
         {
           name: t("sidebar.general.junior-signup"),
-          url: PATHS.SIGN_UP_JUNIOR,
+          url: PATHS.TOURNAMENT.SIGN_UP_JUNIOR,
           icon: IconClipboardCheck,
         },
         {
@@ -63,7 +68,7 @@ const VisitorSidebar = () => {
         },
       ],
     },
-    tournament: {
+    {
       title: t("sidebar.tournament.title"),
       items: [
         // {
@@ -88,7 +93,7 @@ const VisitorSidebar = () => {
         },
       ],
     },
-    junior: {
+    {
       title: t("sidebar.junior.title"),
       items: [
         {
@@ -108,7 +113,23 @@ const VisitorSidebar = () => {
         },
       ],
     },
-  }
+  ]
+
+  // TODO(Phase 3): anchor links to the club page sections
+  const clubGroups = [
+    {
+      title: t("nav.clubGroup"),
+      items: [
+        { name: t("nav.clubHome"), url: PATHS.CLUB.HOME, icon: IconHome },
+      ],
+    },
+  ]
+
+  const groups = section === "tournament" ? tournamentGroups : clubGroups
+  const home =
+    section === "tournament"
+      ? { url: PATHS.TOURNAMENT.HOME, label: t("nav.tournament") }
+      : { url: PATHS.CLUB.HOME, label: t("nav.club") }
 
   return (
     <Sidebar lang={i18n.language}>
@@ -120,29 +141,33 @@ const VisitorSidebar = () => {
               className="data-[slot=sidebar-menu-button]:p-1.5!"
               onClick={() => setOpenMobile(!openMobile)}
             >
-              <Link to={PATHS.HOME}>
-                <IconBeach className="size-6!" />
-                <span className="text-base font-semibold">
-                  Yyteri Beach Ultimate
-                </span>
+              <Link to={localize(home.url)}>
+                {section === "tournament" ? (
+                  <IconBeach className="size-6!" />
+                ) : (
+                  <img
+                    src="/terror-logo.png"
+                    alt=""
+                    className="size-6 object-contain"
+                  />
+                )}
+                <span className="text-base font-semibold">{home.label}</span>
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
       </SidebarHeader>
       <SidebarContent>
-        <SidebarGroup
-          title={sidebarConfig.navGeneral.title}
-          items={sidebarConfig.navGeneral.items}
-        />
-        <SidebarGroup
-          title={sidebarConfig.tournament.title}
-          items={sidebarConfig.tournament.items}
-        />
-        <SidebarGroup
-          title={sidebarConfig.junior.title}
-          items={sidebarConfig.junior.items}
-        />
+        {groups.map((group) => (
+          <SidebarGroup
+            key={group.title}
+            title={group.title}
+            items={group.items.map((item) => ({
+              ...item,
+              url: localize(item.url),
+            }))}
+          />
+        ))}
       </SidebarContent>
       <SidebarFooter>
         <LanguageSelect />
