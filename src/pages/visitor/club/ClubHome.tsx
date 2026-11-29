@@ -1,35 +1,90 @@
 import TournamentBanner from "@/components/custom/TournamentBanner"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+import { Button } from "@/components/ui/button"
+import { CLUB_SECTIONS } from "@/consts"
+import { useEffect } from "react"
 import { useTranslation } from "react-i18next"
+import { useLocation } from "react-router"
+import {
+  AboutUs,
+  Contact,
+  FollowUs,
+  JoinAndLicense,
+  Juniors,
+  Rules,
+  Shop,
+  Trainings,
+  WhatIsUltimate,
+} from "./sections"
 
-/** Club home. Phase 1 placeholder; real sections come in Phase 3. */
+/** Scrolls to "#section" after client-side navigation (e.g. from the sidebar). */
+function useScrollToHash() {
+  const { hash } = useLocation()
+  useEffect(() => {
+    if (!hash) return
+    document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
+  }, [hash])
+}
+
 const ClubHome = () => {
   const { t } = useTranslation()
+  useScrollToHash()
 
   return (
     <div className="flex flex-col gap-6">
       <TournamentBanner />
-      <div className="flex items-center gap-4">
-        <img
-          src="/terror-logo.png"
-          alt={t("club.logoAlt")}
-          className="size-16 object-contain"
-        />
-        <div>
-          <h1 className="text-2xl font-semibold md:text-3xl">
-            {t("club.hero.title")}
-          </h1>
-          <p className="text-muted-foreground">{t("club.hero.pitch")}</p>
+
+      <header className="flex flex-col gap-4">
+        <div className="flex items-center gap-4">
+          <img
+            src="/terror-logo.png"
+            alt={t("club.logoAlt")}
+            width={80}
+            height={80}
+            className="size-16 object-contain md:size-20"
+          />
+          <div>
+            <h1 className="text-3xl font-semibold md:text-4xl">
+              {t("club.hero.title")}
+            </h1>
+            <p className="text-lg text-muted-foreground">
+              {t("club.hero.pitch")}
+            </p>
+          </div>
         </div>
-      </div>
-      <Card className="shadow-xl">
-        <CardHeader>
-          <CardTitle className="text-2xl">{t("club.placeholder.title")}</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <p>{t("club.placeholder.text")}</p>
-        </CardContent>
-      </Card>
+        <div className="flex flex-wrap gap-3">
+          <Button asChild size="lg">
+            <a href="#trainings">{t("club.hero.ctaTrainings")}</a>
+          </Button>
+          <Button asChild size="lg" variant="outline">
+            <a href="#contact">{t("club.hero.ctaContact")}</a>
+          </Button>
+        </div>
+      </header>
+
+      <nav aria-label={t("club.sectionNav")}>
+        <ul className="flex flex-wrap gap-2 text-sm">
+          {CLUB_SECTIONS.map((id) => (
+            <li key={id}>
+              <a
+                href={`#${id}`}
+                className="inline-block rounded-full border px-3 py-1 hover:bg-muted"
+              >
+                {t(`club.sections.${id}`)}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+
+      <WhatIsUltimate />
+      <AboutUs />
+      <Trainings />
+      <Juniors />
+      <JoinAndLicense />
+      <Shop />
+      <Rules />
+      <FollowUs />
+      <Contact />
     </div>
   )
 }

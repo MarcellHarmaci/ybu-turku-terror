@@ -61,4 +61,19 @@ export const LEGACY_REDIRECTS: Record<string, string> = {
   "/junior/standings": PATHS.JUNIOR.STANDINGS,
 }
 
+/** Anchor ids of the club page sections, in page order. */
+export const CLUB_SECTIONS = [
+  "ultimate",
+  "about",
+  "trainings",
+  "juniors",
+  "join",
+  "shop",
+  "rules",
+  "follow",
+  "contact",
+] as const
+
+export type ClubSectionId = (typeof CLUB_SECTIONS)[number]
+
 export const DATE_FORMAT = new Intl.DateTimeFormat("fi-FI")

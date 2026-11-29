@@ -1,0 +1,38 @@
+{
+  "season": {
+    "fi": "Sisäkausi 2026–2027",
+    "en": "Indoor season 2026–2027"
+  },
+  "sessions": [
+    {
+      "day": 2,
+      "start": "17:30",
+      "end": "19:00",
+      "place": "Nummen koulu, alasali",
+      "group": "juniors"
+    },
+    {
+      "day": 2,
+      "start": "18:30",
+      "end": "20:30",
+      "place": "Kupittaan palloiluhalli",
+      "group": "adults",
+      "everyOtherWeek": true
+    },
+    {
+      "day": 4,
+      "start": "18:30",
+      "end": "20:30",
+      "place": "Kupittaan palloiluhalli",
+      "group": "adults",
+      "everyOtherWeek": true
+    },
+    {
+      "day": 7,
+      "start": "19:00",
+      "end": "21:00",
+      "place": "Kupittaan palloiluhalli",
+      "group": "adults"
+    }
+  ]
+}

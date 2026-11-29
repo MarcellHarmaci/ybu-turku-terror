@@ -3,11 +3,155 @@
     "logoAlt": "Turku Terrorin logo",
     "hero": {
       "title": "Turku Terror",
-      "pitch": "Ultimate-seura Turussa – tervetuloa kokeilemaan!"
+      "pitch": "Ultimate-seura Turussa – tervetuloa kokeilemaan!",
+      "ctaTrainings": "Tule treeneihin",
+      "ctaContact": "Ota yhteyttä"
     },
-    "placeholder": {
-      "title": "Sivu rakenteilla",
-      "text": "Aleksi: Seuran sivut ovat rakenteilla. Täältä löytyvät pian treeniajat, tietoa lajista ja seurasta sekä ohjeet seuraan liittymiseen."
+    "sectionNav": "Sivun osiot",
+    "sections": {
+      "ultimate": "Mitä on ultimate?",
+      "about": "Seura",
+      "trainings": "Treenit",
+      "juniors": "Juniorit ja aloittelijat",
+      "join": "Liity ja hanki lisenssi",
+      "shop": "Kauppa",
+      "rules": "Säännöt",
+      "follow": "Seuraa meitä",
+      "contact": "Yhteystiedot"
+    },
+    "ultimate": {
+      "paragraphs": [
+        "Ultimate on vauhdikas frisbeellä pelattava joukkuepeli. Maali syntyy, kun pelaaja ottaa kiekon kiinni vastustajan puolustamalla maalialueella.",
+        "Kiekon kanssa ei saa juosta, vaan kentällä edetään syöttelemällä. Heittäjällä on 10 sekuntia (sisällä 8) aikaa heittää kiekko eteenpäin. Jos syöttö epäonnistuu, kiekko siirtyy vastustajalle.",
+        "Ulkona pelataan 7 vastaan 7 ja sisällä 5 vastaan 5. Sarjoja on naisille, avoimelle sarjalle sekä mixed-joukkueille, joissa pelaa sekä naisia että miehiä.",
+        "Ultimate on kontaktiton laji, eikä siinä ole tuomareita: pelaajat ratkaisevat tilanteet itse reilun pelihengen eli Spirit of the Gamen mukaisesti. Näin pelataan kaikilla tasoilla MM-kisoja myöten."
+      ]
+    },
+    "about": {
+      "paragraphs": [
+        "Turku Terror Ultimate ry on vuonna 1994 perustettu turkulainen ultimate-seura.",
+        "Pelaamme SM-sarjaa naisten, avoimessa ja mixed-sarjassa sekä divaria avoimessa sarjassa. Uudet pelaajat ovat aina tervetulleita – kokemusta ei tarvita.",
+        "Treenaamme ulkona keväästä alkusyksyyn ja sisällä syksystä talveen.",
+        "Järjestämme joka kesä Yyteri Beach Ultimate -rantaturnauksen Porin Yyterissä. Ensimmäinen YBU pelattiin vuonna 1999."
+      ],
+      "todo": "TODO(owner): Historiaa vuoden 2005 jälkeen ja seuran arvot.",
+      "historyTitle": "Historiaa",
+      "history": [
+        {
+          "year": "1994",
+          "text": "Turkuun opiskelemaan muuttaneet Mika Nyyssönen, Kevin Whitty ja Jukka Virtanen alkavat pelata ultimatea Turun normaalikoulun isossa salissa."
+        },
+        {
+          "year": "1995",
+          "text": "Ensimmäinen turnaus, Tampereen talviturnaus – ja samalla seura saa nimensä: Terror."
+        },
+        {
+          "year": "1996",
+          "text": "Junioritoiminta käynnistyy koulujen lajiesittelyjen ansiosta."
+        },
+        {
+          "year": "1997",
+          "text": "Terror järjestää ensimmäisen oman turnauksensa, kun NSUT pelataan Turussa."
+        },
+        {
+          "year": "1999",
+          "text": "Nousu SM-sarjaan ja ensimmäinen Yyteri Beach Ultimate yhdessä porilaisen Mustavariksen kanssa. Seurasta tulee rekisteröity yhdistys."
+        },
+        {
+          "year": "2000",
+          "text": "SM-sarjan neljäs sija sekä voitot Yyterissä ja NSUT:ssa."
+        },
+        {
+          "year": "2004",
+          "text": "Ensimmäinen SM-mitali, avoimen sarjan pronssi. Kesällä ultimaten maajoukkueiden MM-kisat pelataan Turussa terrorilaisten johdolla."
+        },
+        {
+          "year": "2005",
+          "text": "Avoimen sarjan Suomen mestaruus sisäkaudella – ensimmäinen pääkaupunkiseudun ulkopuolelle – ja samana päivänä juniorien SM-kulta."
+        }
+      ]
+    },
+    "trainings": {
+      "intro": "Tämänhetkiset treenivuorot:",
+      "day": "Päivä",
+      "time": "Aika",
+      "place": "Paikka",
+      "group": "Ryhmä",
+      "groups": {
+        "adults": "Aikuiset",
+        "juniors": "Juniorit"
+      },
+      "nimenhuutoText": "Seuran pelaajat ilmoittautuvat treeneihin Nimenhuudossa.",
+      "nimenhuutoButton": "Ilmoittaudu Nimenhuudossa",
+      "firstTime": {
+        "title": "Ensimmäistä kertaa?",
+        "items": [
+          "Kokemusta ei tarvita – tule vain kokeilemaan!",
+          "Ota mukaan urheiluvaatteet, sisäpelikengät (ulkona nappikset) ja vesipullo.",
+          "Kysyttävää? Laita viestiä Instagramissa @turkuterror tai sähköpostilla."
+        ]
+      },
+      "outdoorText": "Ulkokaudella treenaamme kahdesti viikossa, toinen treeneistä aina sunnuntaisin. Ulkokauden treeniajat julkaistaan keväällä.",
+      "feesText": "Harjoitusmaksut maksetaan seuran Holvi-verkkokaupassa.",
+      "feesLink": "Maksa harjoitusmaksu →",
+      "indoorText": "Sisäkaudella treenaamme kahdesti viikossa: sunnuntaisin sekä vuoroviikoin tiistaisin ja torstaisin.",
+      "everyOtherWeek": "joka toinen viikko"
+    },
+    "juniors": {
+      "juniorTitle": "Juniorit",
+      "juniorText": "Juniorivuoro on tiistaisin klo 17.30–19 Nummen koulun alasalissa.",
+      "juniorTodo": "TODO(owner): Juniorien ikäryhmä ja yhteyshenkilö junioreille ja vanhemmille.",
+      "beginnerTitle": "Aloittelijat",
+      "beginnerText": "Aloittelijat ovat tervetulleita aikuisten treeneihin. Järjestämme alkeiskursseja yleensä keväisin ja syksyisin – seuraavan kurssin ajankohta ilmoitetaan täällä ja Instagramissa."
+    },
+    "join": {
+      "intro": "Pelaamiseen tarvitset Suomen Liitokiekkoliiton jäsenyyden ja lisenssin. Molemmat ostetaan Suomisport-palvelusta.",
+      "steps": [
+        {
+          "title": "Luo Sporttitili",
+          "text": "Mene osoitteeseen suomisport.fi, valitse ”Sisään Suomisporttiin” ja luo itsellesi Sporttitili."
+        },
+        {
+          "title": "Osta liiton jäsenyys",
+          "text": "Jäsenyys löytyy Suomisportissa lisenssien joukosta, ei erillisestä jäsenyysosiosta."
+        },
+        {
+          "title": "Osta lisenssi",
+          "text": "Valitse koko kauden lisenssi tai pelkkä kesä- tai talvikauden lisenssi sen mukaan, mitä pelaat. Jäsenyys ja lisenssi ovat erilliset ostokset – kumpikaan ei sisällä toista."
+        },
+        {
+          "title": "Valitse seuraksi Suomen Liitokiekkoliitto",
+          "text": "Turku Terror ei ole Suomisportissa, joten valitse seuraksi Suomen Liitokiekkoliitto."
+        },
+        {
+          "title": "Vakuutus (vapaaehtoinen)",
+          "text": "Vakuutuksen voi ostaa vasta lisenssin jälkeen."
+        }
+      ],
+      "notes": [
+        "Jäsenyyskausi on 1.5.–30.4.",
+        "Kesän harrasteturnauksiin riittää harrastelisenssi."
+      ],
+      "source": "Hinnat ja tarkemmat ohjeet: ultimate.fi"
+    },
+    "shop": {
+      "text": "Holvi-verkkokaupasta voit maksaa harjoitusmaksut sekä ostaa seuran ja Yyteri Beach Ultimaten tuotteita.",
+      "button": "Siirry kauppaan",
+      "photosTodo": "TODO(owner): 2–3 tuotekuvaa."
+    },
+    "rules": {
+      "text": "Ultimatessa pelaajat tuomitsevat itse, joten sääntöihin kannattaa tutustua.",
+      "basics": "Ultimaten perussäännöt (ultimate.fi)",
+      "spirit": "Spirit of the Game (ultimate.fi)",
+      "wfdf": "Viralliset WFDF-säännöt (englanniksi)"
+    },
+    "follow": {
+      "text": "Kuulumiset, kuvat ja tiedotteet löydät somesta."
+    },
+    "contact": {
+      "text": "Kysyttävää treeneistä, junioreista tai seurasta? Ota yhteyttä!",
+      "emailButton": "Lähetä sähköpostia",
+      "emailLabel": "Sähköposti"
     },
     "banner": {
       "text": "Yyteri Beach Ultimate {{year}} →",
