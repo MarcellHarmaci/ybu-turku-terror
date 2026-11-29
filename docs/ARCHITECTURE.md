@@ -2,7 +2,7 @@
 
 Status: Phase 0 inspection, 2026-11-29.
 
-**Decisions (owner, 2026-11-29):** admin option B on Firestore (6.1); club at `/club`; tournament under `/ybu/*` with 301s from old paths; English under `/en/...`. The URL alone decides the language (no `localStorage`); the admin area keeps an in-memory language switch. Firestore rules stay managed in the Firebase console (`firestore.rules` is git-ignored on purpose); the Phase 2 rule for `settings/site` must be added there. Line endings are handled by the owner's git config.
+**Decisions (owner, 2026-11-29):** admin option B on Firestore (6.1); club at `/club`; tournament under `/ybu/*` with 301s from old paths; English under `/en/...`. The URL alone decides the language (no `localStorage`); the admin area keeps an in-memory language switch. Firestore rules stay managed in the Firebase console (`firestore.rules` is git-ignored on purpose); the Phase 2 rule for `settings/site` must be added there (see "Site mode" below). Line endings are handled by the owner's git config.
 
 ## 1. Stack
 
@@ -111,3 +111,19 @@ Options to evaluate then: a post-build prerender step that writes `dist/club/ind
 4. **Language URL:** OK with `/en/...` prefix for English (vs `?lang=en`)?
 5. **Content format:** OK with namespaced i18n JSON + `src/content/*.json` instead of Markdown?
 6. **Line endings:** OK to add a `.gitattributes` normalising to LF as a separate first commit?
+
+## 9. Site mode (Phase 2, implemented)
+
+- **Where:** Firestore document `settings/site`:
+  `{ mode: "auto" | "club" | "tournament", tournamentWindow: { start: "MM-DD", end: "MM-DD" }, tournamentBanner: boolean, updatedAt, updatedBy }`.
+  The window repeats every year, both days are included, and dates are evaluated in Europe/Helsinki time.
+- **Edited in:** `/admin/site`. It uses the existing login and the `admins/{uid}.approved` allow-list.
+- **Read by:** `SiteSettingsProvider` (`src/context/site-settings/`), a live subscription, so changes reach open pages immediately without a redeploy.
+- **Fallback:** `src/content/site.json` is used when the document is missing or invalid, when Firestore fails, or when it takes longer than 1.5 s. `/` shows a skeleton while it waits.
+- **Security rule (Firebase console):** add `'settings'` to the `isEditableByAdmins` list, which gives public read and write for approved admins only:
+
+  ```
+  function isEditableByAdmins(name) {
+    return name in ['page', 'page-content', 'settings'];
+  }
+  ```

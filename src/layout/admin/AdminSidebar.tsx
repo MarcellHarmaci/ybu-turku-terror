@@ -15,6 +15,7 @@ import {
   IconList,
   IconNews,
   IconSettings,
+  IconToggleRight,
   IconTrophy,
 } from "@tabler/icons-react"
 import { useTranslation } from "react-i18next"
@@ -26,6 +27,11 @@ const sidebarConfig = {
   general: {
     title: "General",
     items: [
+      {
+        name: "Site mode",
+        url: PATHS.ADMIN.SITE,
+        icon: IconToggleRight,
+      },
       {
         name: "News",
         url: PATHS.ADMIN.NEWS,

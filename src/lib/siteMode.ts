@@ -1,4 +1,5 @@
 import bundledSite from "@/content/site.json"
+import { z } from "zod"
 
 export type SiteMode = "club" | "tournament" | "auto"
 export type Section = "club" | "tournament"
@@ -79,10 +80,16 @@ export function tournamentYear(
   return String(isTournamentUpcoming(settings, now) ? year : year + 1)
 }
 
-/**
- * Site settings. Phase 1 uses the bundled `src/content/site.json`; Phase 2
- * overrides it with the admin-editable Firestore document.
- */
-export function useSiteSettings(): SiteSettings {
-  return bundledSettings
-}
+const monthDay = z
+  .string()
+  .regex(/^(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/, "Expected MM-DD")
+
+/** Validates the Firestore document; unknown fields (updatedAt…) are dropped. */
+export const siteSettingsSchema = z.object({
+  mode: z.enum(["club", "tournament", "auto"]),
+  tournamentWindow: z.object({ start: monthDay, end: monthDay }),
+  tournamentBanner: z.boolean(),
+})
+
+/** Firestore location of the admin-editable settings. */
+export const SITE_SETTINGS_DOC = { collection: "settings", id: "site" } as const

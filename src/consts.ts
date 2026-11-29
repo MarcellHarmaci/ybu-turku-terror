@@ -26,6 +26,7 @@ export const PATHS = {
   },
   ADMIN: {
     HOME: "/admin",
+    SITE: "/admin/site",
     NEWS: "/admin/news",
     TOURNAMENT: {
       GAME_LIST: "/admin/tournament/game-list",

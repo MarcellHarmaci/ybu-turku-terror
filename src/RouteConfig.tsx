@@ -9,6 +9,7 @@ import { JuniorGameListUrlEditor } from "./pages/admin/junior-url/JuniorGameList
 import { JuniorScheduleUrlEditor } from "./pages/admin/junior-url/JuniorScheduleUrlEditor"
 import { JuniorStandingsUrlEditor } from "./pages/admin/junior-url/JuniorStandingsUrlEditor"
 import NewsEditor from "./pages/admin/news/NewsEditor"
+import SiteModeEditor from "./pages/admin/site/SiteModeEditor"
 import { GameListUrlEditor } from "./pages/admin/url/GameListUrlEditor"
 import { ScheduleUrlEditor } from "./pages/admin/url/ScheduleUrlEditor"
 import { StandingsUrlEditor } from "./pages/admin/url/StandingsUrlEditor"
@@ -75,6 +76,7 @@ const RouteConfig = () => (
 
       <Route path={PATHS.ADMIN.HOME} element={<AdminLayout />}>
         <Route index element={<AdminHome />} />
+        <Route path={PATHS.ADMIN.SITE} element={<SiteModeEditor />} />
         <Route path={PATHS.ADMIN.NEWS} element={<NewsEditor />} />
         {/* Tournament */}
         <Route
