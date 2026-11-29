@@ -137,7 +137,7 @@
     "shop": {
       "text": "In our Holvi web shop you can pay practice fees and buy club and Yyteri Beach Ultimate merchandise.",
       "button": "Go to the shop",
-      "photosTodo": "TODO(owner): 2–3 product photos."
+      "discAlt": "White Turku Terror disc with the club logo and the text “Turku Terror Ultimate ry – 1995, Yyteri Beach Ultimate – 1999”"
     },
     "rules": {
       "text": "In ultimate the players make their own calls, so it's worth getting to know the rules.",
@@ -156,6 +156,7 @@
     "banner": {
       "text": "Yyteri Beach Ultimate {{year}} →",
       "dismiss": "Dismiss notice"
-    }
+    },
+    "teamPhotoAlt": "Turku Terror players on Yyteri beach between Yyteri Beach Ultimate and Turku Terror flags"
   }
 }

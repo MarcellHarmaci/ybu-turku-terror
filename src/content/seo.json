@@ -4,8 +4,14 @@
   "pages": {
     "home": {
       "path": "/",
-      "image": { "src": "/terror-logo.png", "width": 64, "height": 64 },
-      "jsonLd": ["organization"],
+      "image": {
+        "src": "/club-team.jpg",
+        "width": 1600,
+        "height": 900
+      },
+      "jsonLd": [
+        "organization"
+      ],
       "fi": {
         "title": "Turku Terror ja Yyteri Beach Ultimate",
         "description": "Turkulainen ultimate-seura Turku Terror ja sen järjestämä Yyteri Beach Ultimate -rantaturnaus Porissa."
@@ -17,8 +23,14 @@
     },
     "club": {
       "path": "/club",
-      "image": { "src": "/terror-logo.png", "width": 64, "height": 64 },
-      "jsonLd": ["organization"],
+      "image": {
+        "src": "/club-team.jpg",
+        "width": 1600,
+        "height": 900
+      },
+      "jsonLd": [
+        "organization"
+      ],
       "fi": {
         "title": "Turku Terror – ultimate-seura Turussa",
         "description": "Ultimate-seura Turussa vuodesta 1994. Treenit, juniorit, alkeiskurssit ja ohjeet seuraan liittymiseen – tervetuloa kokeilemaan!"
@@ -30,8 +42,14 @@
     },
     "tournament": {
       "path": "/ybu",
-      "image": { "src": "/ybu-header.jpg", "width": 1600, "height": 592 },
-      "jsonLd": ["event"],
+      "image": {
+        "src": "/ybu-header.jpg",
+        "width": 1600,
+        "height": 592
+      },
+      "jsonLd": [
+        "event"
+      ],
       "fi": {
         "title": "Yyteri Beach Ultimate – rantaultimateturnaus Porissa",
         "description": "Yyteri Beach Ultimate (YBU) on Turku Terrorin järjestämä loose mixed -rantaultimateturnaus Porin Yyterissä. Ensimmäinen YBU pelattiin vuonna 1999."
@@ -43,8 +61,12 @@
     }
   },
   "notFound": {
-    "fi": { "title": "Sivua ei löytynyt – Turku Terror" },
-    "en": { "title": "Page not found – Turku Terror" }
+    "fi": {
+      "title": "Sivua ei löytynyt – Turku Terror"
+    },
+    "en": {
+      "title": "Page not found – Turku Terror"
+    }
   },
   "tournamentEvent": {
     "name": "Yyteri Beach Ultimate 2026",

@@ -64,6 +64,15 @@ const ClubHome = ({ pageMeta = true }: { pageMeta?: boolean }) => {
         </div>
       </header>
 
+      <img
+        src="/club-team.jpg"
+        alt={t("club.teamPhotoAlt")}
+        width={1600}
+        height={900}
+        fetchPriority="high"
+        className="w-full rounded-xl shadow-xl"
+      />
+
       <nav aria-label={t("club.sectionNav")}>
         <ul className="flex flex-wrap gap-2 text-sm">
           {CLUB_SECTIONS.map((id) => (

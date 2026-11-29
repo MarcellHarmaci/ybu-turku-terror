@@ -137,7 +137,7 @@
     "shop": {
       "text": "Holvi-verkkokaupasta voit maksaa harjoitusmaksut sekä ostaa seuran ja Yyteri Beach Ultimaten tuotteita.",
       "button": "Siirry kauppaan",
-      "photosTodo": "TODO(owner): 2–3 tuotekuvaa."
+      "discAlt": "Valkoinen Turku Terror -kiekko, jossa seuran logo ja teksti ”Turku Terror Ultimate ry – 1995, Yyteri Beach Ultimate – 1999”"
     },
     "rules": {
       "text": "Ultimatessa pelaajat tuomitsevat itse, joten sääntöihin kannattaa tutustua.",
@@ -156,6 +156,7 @@
     "banner": {
       "text": "Yyteri Beach Ultimate {{year}} →",
       "dismiss": "Sulje ilmoitus"
-    }
+    },
+    "teamPhotoAlt": "Turku Terrorin pelaajia Yyterin rannalla Yyteri Beach Ultimate- ja Turku Terror -lippujen välissä"
   }
 }
