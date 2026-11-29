@@ -11,6 +11,58 @@
         "source": "**",
         "destination": "/index.html"
       }
+    ],
+    "redirects": [
+      {
+        "source": "/rules",
+        "destination": "/ybu/rules",
+        "type": 301
+      },
+      {
+        "source": "/sign-up",
+        "destination": "/ybu/sign-up",
+        "type": 301
+      },
+      {
+        "source": "/sign-up-junior",
+        "destination": "/ybu/sign-up-junior",
+        "type": 301
+      },
+      {
+        "source": "/news",
+        "destination": "/ybu/news",
+        "type": 301
+      },
+      {
+        "source": "/teams",
+        "destination": "/ybu/teams",
+        "type": 301
+      },
+      {
+        "source": "/game-list",
+        "destination": "/ybu/game-list",
+        "type": 301
+      },
+      {
+        "source": "/schedule",
+        "destination": "/ybu/schedule",
+        "type": 301
+      },
+      {
+        "source": "/standings",
+        "destination": "/ybu/standings",
+        "type": 301
+      },
+      {
+        "source": "/junior",
+        "destination": "/ybu/junior",
+        "type": 301
+      },
+      {
+        "source": "/junior/:rest*",
+        "destination": "/ybu/junior/:rest*",
+        "type": 301
+      }
     ]
   }
 }

@@ -1,7 +1,9 @@
-import { BrowserRouter, Route, Routes } from "react-router"
-import { PATHS } from "./consts"
+import { BrowserRouter, Navigate, Route, Routes } from "react-router"
+import { LEGACY_REDIRECTS, PATHS } from "./consts"
 import AdminLayout from "./layout/admin"
+import LanguageRoute from "./layout/LanguageRoute"
 import VisitorLayout from "./layout/visitor"
+import { localizePath } from "./lib/paths"
 import AdminHome from "./pages/admin/AdminHome"
 import { JuniorGameListUrlEditor } from "./pages/admin/junior-url/JuniorGameListUrlEditor"
 import { JuniorScheduleUrlEditor } from "./pages/admin/junior-url/JuniorScheduleUrlEditor"
@@ -10,9 +12,11 @@ import NewsEditor from "./pages/admin/news/NewsEditor"
 import { GameListUrlEditor } from "./pages/admin/url/GameListUrlEditor"
 import { ScheduleUrlEditor } from "./pages/admin/url/ScheduleUrlEditor"
 import { StandingsUrlEditor } from "./pages/admin/url/StandingsUrlEditor"
+import ClubHome from "./pages/visitor/club/ClubHome"
 import GameList from "./pages/visitor/GameList"
 import Home from "./pages/visitor/Home"
 import JuniorSignUp from "./pages/visitor/JuniorSignup"
+import Landing from "./pages/visitor/Landing"
 import News from "./pages/visitor/News"
 import Rules from "./pages/visitor/Rules"
 import Schedule from "./pages/visitor/Schedule"
@@ -23,28 +27,51 @@ import JuniorGameList from "./pages/visitor/junior/JuniorGameList"
 import JuniorSchedule from "./pages/visitor/junior/JuniorSchedule"
 import JuniorStandings from "./pages/visitor/junior/JuniorStandings"
 
+/** Visitor routes for one language: Finnish at the bare paths, English under "/en". */
+const visitorRoutes = (language: "fi" | "en") => {
+  const p = (path: string) => localizePath(path, language)
+
+  return (
+    <Route element={<LanguageRoute language={language} />}>
+      <Route element={<VisitorLayout />}>
+        <Route path={p(PATHS.HOME)} element={<Landing />} />
+        <Route path={p(PATHS.CLUB.HOME)} element={<ClubHome />} />
+
+        <Route path={p(PATHS.TOURNAMENT.HOME)} element={<Home />} />
+        <Route path={p(PATHS.TOURNAMENT.RULES)} element={<Rules />} />
+        <Route path={p(PATHS.TOURNAMENT.SIGN_UP)} element={<SignUp />} />
+        <Route
+          path={p(PATHS.TOURNAMENT.SIGN_UP_JUNIOR)}
+          element={<JuniorSignUp />}
+        />
+        <Route path={p(PATHS.TOURNAMENT.NEWS)} element={<News />} />
+        <Route path={p(PATHS.TOURNAMENT.TEAMS)} element={<Teams />} />
+        <Route path={p(PATHS.TOURNAMENT.GAME_LIST)} element={<GameList />} />
+        <Route path={p(PATHS.TOURNAMENT.SCHEDULE)} element={<Schedule />} />
+        <Route path={p(PATHS.TOURNAMENT.STANDINGS)} element={<Standings />} />
+
+        <Route path={p(PATHS.JUNIOR.HOME)} element={<Home />} />
+        <Route path={p(PATHS.JUNIOR.GAME_LIST)} element={<JuniorGameList />} />
+        <Route path={p(PATHS.JUNIOR.SCHEDULE)} element={<JuniorSchedule />} />
+        <Route
+          path={p(PATHS.JUNIOR.STANDINGS)}
+          element={<JuniorStandings />}
+        />
+      </Route>
+    </Route>
+  )
+}
+
 const RouteConfig = () => (
   <BrowserRouter>
     <Routes>
-      <Route element={<VisitorLayout />}>
-        <Route path={PATHS.HOME} element={<Home />} />
-        <Route path={PATHS.RULES} element={<Rules />} />
-        <Route path={PATHS.SIGN_UP} element={<SignUp />} />
-        <Route path={PATHS.SIGN_UP_JUNIOR} element={<JuniorSignUp />} />
+      {visitorRoutes("fi")}
+      {visitorRoutes("en")}
 
-        <Route path={PATHS.TOURNAMENT.NEWS} element={<News />} />
-        <Route path={PATHS.TOURNAMENT.TEAMS} element={<Teams />} />
-        <Route path={PATHS.TOURNAMENT.GAME_LIST} element={<GameList />} />
-        <Route path={PATHS.TOURNAMENT.SCHEDULE} element={<Schedule />} />
-        <Route path={PATHS.TOURNAMENT.STANDINGS} element={<Standings />} />
-
-        <Route path={PATHS.JUNIOR.HOME}>
-          <Route index element={<Home />} />
-          <Route path={PATHS.JUNIOR.GAME_LIST} element={<JuniorGameList />} />
-          <Route path={PATHS.JUNIOR.SCHEDULE} element={<JuniorSchedule />} />
-          <Route path={PATHS.JUNIOR.STANDINGS} element={<JuniorStandings />} />
-        </Route>
-      </Route>
+      {/* Old root-level tournament links. Firebase Hosting also 301s these. */}
+      {Object.entries(LEGACY_REDIRECTS).map(([from, to]) => (
+        <Route key={from} path={from} element={<Navigate to={to} replace />} />
+      ))}
 
       <Route path={PATHS.ADMIN.HOME} element={<AdminLayout />}>
         <Route index element={<AdminHome />} />

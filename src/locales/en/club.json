@@ -1,0 +1,17 @@
+{
+  "club": {
+    "logoAlt": "Turku Terror logo",
+    "hero": {
+      "title": "Turku Terror",
+      "pitch": "Ultimate club in Turku – come and give it a try!"
+    },
+    "placeholder": {
+      "title": "Under construction",
+      "text": "Aleksi: The club pages are under construction. Training times, information about the sport and the club, and how to join are coming soon."
+    },
+    "banner": {
+      "text": "Yyteri Beach Ultimate {{year}} →",
+      "dismiss": "Dismiss notice"
+    }
+  }
+}

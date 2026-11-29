@@ -1,0 +1,17 @@
+{
+  "club": {
+    "logoAlt": "Turku Terrorin logo",
+    "hero": {
+      "title": "Turku Terror",
+      "pitch": "Ultimate-seura Turussa – tervetuloa kokeilemaan!"
+    },
+    "placeholder": {
+      "title": "Sivu rakenteilla",
+      "text": "Aleksi: Seuran sivut ovat rakenteilla. Täältä löytyvät pian treeniajat, tietoa lajista ja seurasta sekä ohjeet seuraan liittymiseen."
+    },
+    "banner": {
+      "text": "Yyteri Beach Ultimate {{year}} →",
+      "dismiss": "Sulje ilmoitus"
+    }
+  }
+}
