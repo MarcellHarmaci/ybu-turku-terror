@@ -1,38 +1,4 @@
 {
-  "app": {
-    "title": "YBU Turku Terror"
-  },
-  "sidebar": {
-    "general": {
-      "title": "Yleinen",
-      "info": "Turnaustiedot",
-      "rules": "Säännöt",
-      "signup": "Ilmoittautuminen",
-      "junior-signup": "Junnujen ilmoittautuminen"
-    },
-    "tournament": {
-      "title": "Turnaus",
-      "news": "Uutiset",
-      "teams": "Joukkueet",
-      "gameList": "Pelilista",
-      "schedule": "Aikataulu",
-      "standings": "Sarjataulukko"
-    },
-    "junior": {
-      "title": "Junnuturnaus",
-      "gameList": "Pelilista",
-      "schedule": "Aikataulu",
-      "standings": "Sarjataulukko"
-    },
-    "language": "Kieli",
-    "mode": {
-      "switch": "Vaihda {{nextMode}}-tilaan",
-      "switch-next-mode-light": "vaalea",
-      "switch-next-mode-dark": "tumma",
-      "light": "Vaalea tila",
-      "dark": "Tumma tila"
-    }
-  },
   "signup": {
     "title": "Ilmoittautuminen",
     "description": "Rekisteröi joukkueesi vuoden 2026 Yyteri Beach Ultimate -turnaukseen!",
@@ -104,7 +70,9 @@
           "modes": [
             {
               "name": "Pori - Yyteri bussit",
-              "urls": ["https://pjl.pori.fi/etusivu/aikataulut-ja-reitit/"],
+              "urls": [
+                "https://pjl.pori.fi/etusivu/aikataulut-ja-reitit/"
+              ],
               "description": "Linja 34 Porin keskustasta Yyteriin, pysäkit Yyteri leirintä I (camping), Yyterin Sannat E (info ja ranta), Yyterin Hotelli E (hotelli). Kesto noin 25 min."
             }
           ]
@@ -120,7 +88,9 @@
             },
             {
               "name": "Junat",
-              "urls": ["https://www.vr.fi/aikataulut"]
+              "urls": [
+                "https://www.vr.fi/aikataulut"
+              ]
             }
           ]
         }
@@ -206,14 +176,23 @@
         {
           "day": "Lauantai",
           "events": [
-            { "time": "Noin klo 9.00-16.30", "event": "Pelit rannalla" },
-            { "time": "Klo 19-01", "event": "Rantabileet" }
+            {
+              "time": "Noin klo 9.00-16.30",
+              "event": "Pelit rannalla"
+            },
+            {
+              "time": "Klo 19-01",
+              "event": "Rantabileet"
+            }
           ]
         },
         {
           "day": "Sunnuntai",
           "events": [
-            { "time": "Noin klo 9.00-16.30", "event": "Pelit rannalla" },
+            {
+              "time": "Noin klo 9.00-16.30",
+              "event": "Pelit rannalla"
+            },
             {
               "time": "Klo 14.00-16.00",
               "event": "Saunat varattuna turnaukseen osallistuneille. Saunat sijaitsevat Camping alueen portin läheisyydessä."
