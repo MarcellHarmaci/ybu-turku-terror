@@ -1,0 +1,46 @@
+{
+  "app": {
+    "title": "YBU Turku Terror"
+  },
+  "sidebar": {
+    "general": {
+      "title": "General",
+      "info": "Tournament Information",
+      "rules": "Rules",
+      "signup": "Sign-up",
+      "junior-signup": "Junior Sign-up"
+    },
+    "tournament": {
+      "title": "Tournament",
+      "news": "News",
+      "teams": "Teams/pools",
+      "gameList": "Game List",
+      "schedule": "Schedule",
+      "standings": "Standings"
+    },
+    "junior": {
+      "title": "Junior Tournament",
+      "gameList": "Game List",
+      "schedule": "Schedule",
+      "standings": "Standings"
+    },
+    "language": "Language",
+    "mode": {
+      "switch": "Switch to {{nextMode}} mode",
+      "switch-next-mode-light": "light",
+      "switch-next-mode-dark": "dark",
+      "light": "Light mode",
+      "dark": "Dark mode"
+    }
+  },
+  "nav": {
+    "club": "Turku Terror",
+    "tournament": "Yyteri Beach Ultimate",
+    "switcher": "Choose section",
+    "clubHome": "Home",
+    "clubGroup": "Club"
+  },
+  "footer": {
+    "email": "Email"
+  }
+}

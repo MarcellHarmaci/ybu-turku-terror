@@ -1,0 +1,46 @@
+{
+  "app": {
+    "title": "YBU Turku Terror"
+  },
+  "sidebar": {
+    "general": {
+      "title": "Yleinen",
+      "info": "Turnaustiedot",
+      "rules": "Säännöt",
+      "signup": "Ilmoittautuminen",
+      "junior-signup": "Junnujen ilmoittautuminen"
+    },
+    "tournament": {
+      "title": "Turnaus",
+      "news": "Uutiset",
+      "teams": "Joukkueet",
+      "gameList": "Pelilista",
+      "schedule": "Aikataulu",
+      "standings": "Sarjataulukko"
+    },
+    "junior": {
+      "title": "Junnuturnaus",
+      "gameList": "Pelilista",
+      "schedule": "Aikataulu",
+      "standings": "Sarjataulukko"
+    },
+    "language": "Kieli",
+    "mode": {
+      "switch": "Vaihda {{nextMode}}-tilaan",
+      "switch-next-mode-light": "vaalea",
+      "switch-next-mode-dark": "tumma",
+      "light": "Vaalea tila",
+      "dark": "Tumma tila"
+    }
+  },
+  "nav": {
+    "club": "Turku Terror",
+    "tournament": "Yyteri Beach Ultimate",
+    "switcher": "Valitse osio",
+    "clubHome": "Etusivu",
+    "clubGroup": "Seura"
+  },
+  "footer": {
+    "email": "Sähköposti"
+  }
+}

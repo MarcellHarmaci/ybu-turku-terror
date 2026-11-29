@@ -1,0 +1,10 @@
+{
+  "mode": "auto",
+  "tournamentWindow": {
+    "start": "06-01",
+    "end": "08-31"
+  },
+  "tournamentBanner": true,
+  "contactEmail": "turkuterror@gmail.com",
+  "googleCalendarId": "turkuterror@gmail.com"
+}

@@ -8,6 +8,8 @@ import {
   CardTitle,
 } from "@/components/ui/card"
 import { Separator } from "@/components/ui/separator"
+import links from "@/content/links.json"
+import site from "@/content/site.json"
 import type { AccommodationOption } from "@/model/AccommodationOption"
 import type { FeedbackItem } from "@/model/FeedbackItem"
 import type { FoodOption, FoodPlace } from "@/model/FoodOption"
@@ -48,7 +50,7 @@ export function Home() {
       </div>
 
       <Card className="shadow-xl">
-        <img src="ybu-header.jpg" alt="YBU Design Header" />
+        <img src="/ybu-header.jpg" alt="YBU Design Header" />
         <CardHeader>
           <CardTitle className="text-2xl md:text-3xl">
             {t("home.main.overview")}
@@ -61,16 +63,16 @@ export function Home() {
             <Trans
               i18nKey="home.main.contact"
               components={[
-                <Link target="_blank" to={"mailto:turkuterror@gmail.com"} />,
+                <Link target="_blank" to={`mailto:${site.contactEmail}`} />,
                 <Link
                   target="_blank"
                   className="text-blue-700"
-                  to={"https://www.instagram.com/turkuterror/"}
+                  to={links.instagram}
                 />,
                 <Link
                   target="_blank"
                   className="text-blue-700"
-                  to={"https://chat.whatsapp.com/LTRNlILID6YFXxtWhCzRWY"}
+                  to={links.ybuWhatsapp}
                 />,
               ]}
             />
@@ -91,7 +93,7 @@ export function Home() {
             )
           )}
         </CardContent>
-          <img src="beach-map.png" alt="Beach Map" />
+          <img src="/beach-map.png" alt="Beach Map" />
       </Card>
 
       <Card className="shadow-xl">
