@@ -30,7 +30,7 @@
     "about": {
       "paragraphs": [
         "Turku Terror Ultimate ry on vuonna 1994 perustettu turkulainen ultimate-seura.",
-        "Pelaamme SM-sarjaa naisten, avoimessa ja mixed-sarjassa sekä divaria avoimessa sarjassa. Uudet pelaajat ovat aina tervetulleita – kokemusta ei tarvita.",
+        "Pelaamme SM-sarjaa naisissa, avoimessa ja mixed-sarjassa sekä divaria avoimessa sarjassa. Uudet pelaajat ovat aina tervetulleita – kokemusta ei tarvita.",
         "Treenaamme ulkona keväästä alkusyksyyn ja sisällä syksystä talveen.",
         "Järjestämme joka kesä Yyteri Beach Ultimate -rantaturnauksen Porin Yyterissä. Ensimmäinen YBU pelattiin vuonna 1999."
       ],
@@ -100,12 +100,13 @@
     "juniors": {
       "juniorTitle": "Juniorit",
       "juniorText": "Juniorivuoro on tiistaisin klo 17.30–19 Nummen koulun alasalissa.",
-      "juniorTodo": "TODO(owner): Juniorien ikäryhmä ja yhteyshenkilö junioreille ja vanhemmille.",
+      "juniorAges": "Junioritoiminta on 10–17-vuotiaille. Vanhimmat juniorit voivat liittyä myös aikuisten treeneihin.",
+      "juniorContact": "Kysyttävää junioritoiminnasta? Juniorit ja vanhemmat voivat ottaa yhteyttä sähköpostitse.",
       "beginnerTitle": "Aloittelijat",
       "beginnerText": "Aloittelijat ovat tervetulleita aikuisten treeneihin. Järjestämme alkeiskursseja yleensä keväisin ja syksyisin – seuraavan kurssin ajankohta ilmoitetaan täällä ja Instagramissa."
     },
     "join": {
-      "intro": "Pelaamiseen tarvitset Suomen Liitokiekkoliiton jäsenyyden ja lisenssin. Molemmat ostetaan Suomisport-palvelusta.",
+      "intro": "Kilpapelaamiseen tarvitset Suomen Liitokiekkoliiton jäsenyyden ja lisenssin. Molemmat ostetaan Suomisport-palvelusta.",
       "steps": [
         {
           "title": "Luo Sporttitili",
