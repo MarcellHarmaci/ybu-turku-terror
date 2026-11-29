@@ -1,6 +1,7 @@
 import TournamentBanner from "@/components/custom/TournamentBanner"
 import { Button } from "@/components/ui/button"
 import { CLUB_SECTIONS } from "@/consts"
+import { usePageMeta } from "@/hooks/usePageMeta"
 import { useEffect } from "react"
 import { useTranslation } from "react-i18next"
 import { useLocation } from "react-router"
@@ -25,9 +26,11 @@ function useScrollToHash() {
   }, [hash])
 }
 
-const ClubHome = () => {
+/** `pageMeta={false}` when embedded on "/", which sets its own title. */
+const ClubHome = ({ pageMeta = true }: { pageMeta?: boolean }) => {
   const { t } = useTranslation()
   useScrollToHash()
+  usePageMeta(pageMeta ? "club" : null)
 
   return (
     <div className="flex flex-col gap-6">

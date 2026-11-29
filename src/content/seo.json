@@ -1,0 +1,54 @@
+{
+  "siteUrl": "https://ybu.fi",
+  "siteName": "Turku Terror",
+  "pages": {
+    "home": {
+      "path": "/",
+      "image": { "src": "/terror-logo.png", "width": 64, "height": 64 },
+      "jsonLd": ["organization"],
+      "fi": {
+        "title": "Turku Terror ja Yyteri Beach Ultimate",
+        "description": "Turkulainen ultimate-seura Turku Terror ja sen järjestämä Yyteri Beach Ultimate -rantaturnaus Porissa."
+      },
+      "en": {
+        "title": "Turku Terror and Yyteri Beach Ultimate",
+        "description": "Turku Terror, an ultimate club in Turku, and Yyteri Beach Ultimate, the beach tournament it organises in Pori."
+      }
+    },
+    "club": {
+      "path": "/club",
+      "image": { "src": "/terror-logo.png", "width": 64, "height": 64 },
+      "jsonLd": ["organization"],
+      "fi": {
+        "title": "Turku Terror – ultimate-seura Turussa",
+        "description": "Ultimate-seura Turussa vuodesta 1994. Treenit, juniorit, alkeiskurssit ja ohjeet seuraan liittymiseen – tervetuloa kokeilemaan!"
+      },
+      "en": {
+        "title": "Turku Terror – ultimate club in Turku",
+        "description": "Ultimate club in Turku since 1994. Practices, juniors, beginner courses and how to join – come and give it a try!"
+      }
+    },
+    "tournament": {
+      "path": "/ybu",
+      "image": { "src": "/ybu-header.jpg", "width": 1600, "height": 592 },
+      "jsonLd": ["event"],
+      "fi": {
+        "title": "Yyteri Beach Ultimate – rantaultimateturnaus Porissa",
+        "description": "Yyteri Beach Ultimate (YBU) on Turku Terrorin järjestämä loose mixed -rantaultimateturnaus Porin Yyterissä. Ensimmäinen YBU pelattiin vuonna 1999."
+      },
+      "en": {
+        "title": "Yyteri Beach Ultimate – beach ultimate tournament in Pori",
+        "description": "Yyteri Beach Ultimate (YBU) is a loose mixed beach ultimate tournament in Yyteri, Pori, organised by Turku Terror since 1999."
+      }
+    }
+  },
+  "notFound": {
+    "fi": { "title": "Sivua ei löytynyt – Turku Terror" },
+    "en": { "title": "Page not found – Turku Terror" }
+  },
+  "tournamentEvent": {
+    "name": "Yyteri Beach Ultimate 2026",
+    "startDate": "2026-08-15",
+    "endDate": "2026-08-16"
+  }
+}

@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react"
 import path from "path"
 import { visualizer } from "rollup-plugin-visualizer"
 import { defineConfig } from "vite"
+import { seoPages } from "./build/seoPages"
 
 const chunkDef: Record<string, string[]> = {
   "vendor-editor": ["reactjs-tiptap-editor"],
@@ -32,6 +33,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+    seoPages(),
     visualizer({
       filename: "dist/stats.html",
       open: true,

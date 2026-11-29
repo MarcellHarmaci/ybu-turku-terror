@@ -1,5 +1,6 @@
 import { Skeleton } from "@/components/ui/skeleton"
 import { useSiteSettingsState } from "@/context/site-settings/useSiteSettings"
+import { usePageMeta } from "@/hooks/usePageMeta"
 import { resolveMode } from "@/lib/siteMode"
 import ClubHome from "./club/ClubHome"
 import Home from "./Home"
@@ -7,6 +8,7 @@ import Home from "./Home"
 /** "/" shows the club or the tournament depending on the site mode. */
 const Landing = () => {
   const { settings, status } = useSiteSettingsState()
+  usePageMeta("home")
 
   // Brief wait for Firestore so the page doesn't flash the wrong section
   if (status === "loading") {
@@ -19,7 +21,11 @@ const Landing = () => {
     )
   }
 
-  return resolveMode(settings).section === "tournament" ? <Home /> : <ClubHome />
+  return resolveMode(settings).section === "tournament" ? (
+    <Home pageMeta={false} />
+  ) : (
+    <ClubHome pageMeta={false} />
+  )
 }
 
 export default Landing

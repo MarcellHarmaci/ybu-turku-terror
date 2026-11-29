@@ -127,3 +127,14 @@ Options to evaluate then: a post-build prerender step that writes `dist/club/ind
     return name in ['page', 'page-content', 'settings'];
   }
   ```
+
+## 10. SEO and link previews (Phase 6)
+
+- **Per-page HTML:** `build/seoPages.ts` is a Vite build plugin. After each build it writes `index.html`, `en.html`, `club.html`, `en/club.html`, `ybu.html` and `en/ybu.html`. Each has its own `<title>`, description, canonical and `hreflang` links, Open Graph and Twitter tags, and JSON-LD: `SportsOrganization` for the club and `SportsEvent` for YBU. The plugin also writes `sitemap.xml`.
+  - Firebase Hosting serves these through `"cleanUrls": true` (`/club` → `club.html`). Every other path still falls back to `index.html`.
+  - The plugin replaces whatever sits between `<!-- seo:start -->` and `<!-- seo:end -->` in `index.html`.
+- **Edit texts in** `src/content/seo.json`: titles, descriptions, share images, and the YBU event name and dates for structured data. Update `tournamentEvent` every year.
+- **In-app navigation:** `usePageMeta` keeps `document.title` and the description in sync. The layout sets a per-section default with a layout effect, and pages override it with a normal effect.
+- **404:** unknown URLs render `NotFound` with `robots: noindex`. Firebase still answers with HTTP 200, so these are "soft" 404s.
+- **Not done:** full server-side rendering of page content. Google renders JavaScript, and link-preview bots only read the `<head>`, so per-page heads cover the plan's acceptance checks. Revisit if search results show empty snippets.
+- **robots.txt:** `public/robots.txt` disallows `/admin`.

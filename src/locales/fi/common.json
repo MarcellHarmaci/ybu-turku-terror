@@ -52,5 +52,11 @@
     "subscribe": "iCal",
     "addToGoogle": "Lisää Google-kalenteriin",
     "subscribeTitle": "Tilaa kalenterit omaan kalenteriisi:"
+  },
+  "notFound": {
+    "title": "Sivua ei löytynyt",
+    "text": "Etsimääsi sivua ei ole olemassa tai se on siirretty.",
+    "club": "Turku Terrorin etusivulle",
+    "tournament": "Yyteri Beach Ultimateen"
   }
 }
