@@ -1,6 +1,7 @@
 import { PATHS } from "@/consts"
 import { stripLanguage } from "@/lib/paths"
-import { resolveMode, useSiteSettings, type Section } from "@/lib/siteMode"
+import { useSiteSettings } from "@/context/site-settings/useSiteSettings"
+import { resolveMode, type Section } from "@/lib/siteMode"
 import { useLocation } from "react-router"
 
 const isUnder = (pathname: string, base: string) =>

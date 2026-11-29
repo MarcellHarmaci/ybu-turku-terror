@@ -1,10 +1,7 @@
 import { PATHS } from "@/consts"
 import { useLocalizedPath } from "@/hooks/useLocalizedPath"
-import {
-  isTournamentUpcoming,
-  tournamentYear,
-  useSiteSettings,
-} from "@/lib/siteMode"
+import { useSiteSettings } from "@/context/site-settings/useSiteSettings"
+import { isTournamentUpcoming, tournamentYear } from "@/lib/siteMode"
 import { IconBeach, IconX } from "@tabler/icons-react"
 import { useState } from "react"
 import { useTranslation } from "react-i18next"
