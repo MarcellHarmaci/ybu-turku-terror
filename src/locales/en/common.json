@@ -42,5 +42,15 @@
   },
   "footer": {
     "email": "Email"
+  },
+  "calendar": {
+    "iframeTitle": "Turku Terror practice calendar",
+    "title": "Calendar",
+    "privacy": "The calendar is loaded from Google, which may set cookies. It is only shown after you press the button.",
+    "show": "Show calendar",
+    "open": "Open in Google Calendar",
+    "subscribe": "iCal",
+    "addToGoogle": "Add to Google Calendar",
+    "subscribeTitle": "Subscribe to the calendars in your own calendar:"
   }
 }

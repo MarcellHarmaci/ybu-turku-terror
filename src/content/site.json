@@ -6,5 +6,38 @@
   },
   "tournamentBanner": true,
   "contactEmail": "turkuterror@gmail.com",
-  "googleCalendarId": "turkuterror@gmail.com"
+  "googleCalendars": [
+    {
+      "id": "4hiiq06dd2d47ao51kudclisvo@group.calendar.google.com",
+      "color": "#33b679",
+      "name": {
+        "fi": "Treenit",
+        "en": "Practices"
+      }
+    },
+    {
+      "id": "11d71fdb328e1f06cf804aa29be9039e4cbe2717837784987ccb35815a002437@group.calendar.google.com",
+      "color": "#7cb342",
+      "name": {
+        "fi": "Junnut",
+        "en": "Juniors"
+      }
+    },
+    {
+      "id": "turkuterror@gmail.com",
+      "color": "#f6bf26",
+      "name": {
+        "fi": "Turku Terror",
+        "en": "Turku Terror events"
+      }
+    },
+    {
+      "id": "dd0997517b585facbd4ba6c8749490c5ba9427cc1624cc5824d6d0eb2ccd9b3f@group.calendar.google.com",
+      "color": "#4285f4",
+      "name": {
+        "fi": "Liitokiekkoliitto",
+        "en": "Finnish Flying Disc Association"
+      }
+    }
+  ]
 }
