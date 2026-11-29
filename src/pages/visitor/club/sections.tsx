@@ -219,16 +219,28 @@ export const Shop = () => {
   const { t } = useTranslation()
   return (
     <Section id="shop">
-      <p>{t("club.shop.text")}</p>
-      <div>
-        <Button asChild>
-          <a href={links.shop} {...external}>
-            <IconShoppingBag />
-            {t("club.shop.button")}
-          </a>
-        </Button>
+      <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+        <a href={links.shop} {...external} className="shrink-0 sm:w-56">
+          <img
+            src="/shop-disc.png"
+            alt={t("club.shop.discAlt")}
+            width={463}
+            height={463}
+            loading="lazy"
+            decoding="async"
+            className="w-full max-w-56 rounded-lg shadow-md"
+          />
+        </a>
+        <div className="flex flex-col items-start gap-3">
+          <p>{t("club.shop.text")}</p>
+          <Button asChild>
+            <a href={links.shop} {...external}>
+              <IconShoppingBag />
+              {t("club.shop.button")}
+            </a>
+          </Button>
+        </div>
       </div>
-      <Todo>{t("club.shop.photosTodo")}</Todo>
     </Section>
   )
 }
