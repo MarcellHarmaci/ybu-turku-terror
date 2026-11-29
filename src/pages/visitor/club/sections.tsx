@@ -165,7 +165,14 @@ export const Juniors = () => {
     <Section id="juniors">
       <h3 className="text-lg font-semibold">{t("club.juniors.juniorTitle")}</h3>
       <p>{t("club.juniors.juniorText")}</p>
-      <Todo>{t("club.juniors.juniorTodo")}</Todo>
+      <p>{t("club.juniors.juniorAges")}</p>
+      <p>{t("club.juniors.juniorContact")}</p>
+      <div>
+        <EmailButton
+          email={site.contactEmail}
+          label={t("club.contact.emailButton")}
+        />
+      </div>
       <h3 className="mt-2 text-lg font-semibold">
         {t("club.juniors.beginnerTitle")}
       </h3>

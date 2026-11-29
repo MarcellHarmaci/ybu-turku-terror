@@ -100,12 +100,13 @@
     "juniors": {
       "juniorTitle": "Juniors",
       "juniorText": "Junior practice is on Tuesdays at 17:30–19:00 in the lower gym of Nummen koulu.",
-      "juniorTodo": "TODO(owner): Junior age group and a contact person for juniors and parents.",
+      "juniorAges": "Junior activities are for ages 10–17. The oldest juniors can also join the adult practices.",
+      "juniorContact": "Questions about juniors? Juniors and parents can reach us by email.",
       "beginnerTitle": "Beginners",
       "beginnerText": "Beginners are welcome at the adult practices. We usually run beginner courses in spring and autumn – the next course will be announced here and on Instagram."
     },
     "join": {
-      "intro": "To play, you need a membership of the Finnish Flying Disc Association (Suomen Liitokiekkoliitto) and a licence. Both are bought in the Suomisport service.",
+      "intro": "To play competitively, you need a membership of the Finnish Flying Disc Association (Suomen Liitokiekkoliitto) and a licence. Both are bought in the Suomisport service.",
       "steps": [
         {
           "title": "Create a Sporttitili account",
