@@ -19,6 +19,7 @@ import Home from "./pages/visitor/Home"
 import JuniorSignUp from "./pages/visitor/JuniorSignup"
 import Landing from "./pages/visitor/Landing"
 import News from "./pages/visitor/News"
+import NotFound from "./pages/visitor/NotFound"
 import Rules from "./pages/visitor/Rules"
 import Schedule from "./pages/visitor/Schedule"
 import SignUp from "./pages/visitor/Signup"
@@ -57,6 +58,12 @@ const visitorRoutes = (language: "fi" | "en") => {
         <Route
           path={p(PATHS.JUNIOR.STANDINGS)}
           element={<JuniorStandings />}
+        />
+
+        {/* Unknown URLs; more specific routes always win over these */}
+        <Route
+          path={language === "en" ? "/en/*" : "/*"}
+          element={<NotFound />}
         />
       </Route>
     </Route>

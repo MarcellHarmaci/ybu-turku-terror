@@ -53,7 +53,8 @@
         "Lankongin yläpäästä saa otettua juomavettä (HUOM! Kannattaa ottaa mukaan isompi vesikanisteri joukkuetta varten, jos tällainen löytyy). Rannalta löytyy myös vessat.",
         "Turnauksen ajaksi perustetaan WhatsApp-yhteisö, johon luodaan Yleinen-kanava, joka on avoin kaikille. Lisäksi YBU-yhteisöstä löytyy Yhteishenkilöt-kanava, johon lisätään joukkueiden yhteyshenkilöt ja jossa jaetaan tarvittaessa turnausta koskevaa informaatiota.",
         "Joukkueilla tulee olla mukana omat EA-tarvikkeet."
-      ]
+      ],
+      "mapAlt": "Kartta Yyterin rannan pelikentistä"
     },
     "fees": {
       "title": "Maksut",

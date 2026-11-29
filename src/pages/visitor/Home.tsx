@@ -10,6 +10,7 @@ import {
 import { Separator } from "@/components/ui/separator"
 import links from "@/content/links.json"
 import site from "@/content/site.json"
+import { usePageMeta } from "@/hooks/usePageMeta"
 import type { AccommodationOption } from "@/model/AccommodationOption"
 import type { FeedbackItem } from "@/model/FeedbackItem"
 import type { FoodOption, FoodPlace } from "@/model/FoodOption"
@@ -17,8 +18,10 @@ import type { ScheduleItem } from "@/model/ScheduleItem"
 import type { TravelOption } from "@/model/TravelOption"
 import { Trans, useTranslation } from "react-i18next"
 
-export function Home() {
+/** `pageMeta={false}` when embedded on "/", which sets its own title. */
+export function Home({ pageMeta = true }: { pageMeta?: boolean }) {
   const { t } = useTranslation()
+  usePageMeta(pageMeta ? "tournament" : null)
 
   const travelOptions = t("home.travel.options", {
     returnObjects: true,
@@ -50,7 +53,13 @@ export function Home() {
       </div>
 
       <Card className="shadow-xl">
-        <img src="/ybu-header.jpg" alt="YBU Design Header" />
+        <img
+          src="/ybu-header.jpg"
+          alt="Yyteri Beach Ultimate"
+          width={1600}
+          height={592}
+          fetchPriority="high"
+        />
         <CardHeader>
           <CardTitle className="text-2xl md:text-3xl">
             {t("home.main.overview")}
@@ -93,7 +102,14 @@ export function Home() {
             )
           )}
         </CardContent>
-          <img src="/beach-map.png" alt="Beach Map" />
+          <img
+          src="/beach-map.png"
+          alt={t("home.general.mapAlt")}
+          width={602}
+          height={424}
+          loading="lazy"
+          decoding="async"
+        />
       </Card>
 
       <Card className="shadow-xl">
